@@ -5,7 +5,7 @@ import { join, relative } from 'node:path';
 /**
  * The display-only invariant, enforced instead of promised.
  *
- * CLAUDE.md states the contract: "never add code that writes note content or makes
+ * AGENTS.md states the contract: "never add code that writes note content or makes
  * network requests; the only persistence is saveData (data.json) and the
  * plugin-folder sidecar (tags.json)". docs/TESTING.md asks a human to confirm "No
  * .md file was modified" by uninstalling and looking. That is the plugin's entire
